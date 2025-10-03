@@ -1,0 +1,120 @@
+.heading-blue {
+  font-size: 32px;
+  color: blue;
+}
+ 
+.heading-center-bold {
+  font-weight: bold;
+  text-align: center;
+}
+ 
+.paragraph-red {
+  color: red;
+}
+ 
+.paragraph-large {
+  font-size: 20px;
+  line-height: 1.5;
+}
+ 
+p[p="trans"] {
+  text-transform: uppercase;
+}
+ 
+p {
+  letter-spacing: 2px;
+}
+ 
+p {
+  font-style: italic;
+}
+ 
+span {
+  background-color: yellow;
+}
+ 
+div {
+  padding: 20px;
+  background-color: lightgray;
+}
+ 
+div {
+  margin: 30px;
+  border: 2px solid black;
+}
+ 
+a {
+  color: green;
+  text-decoration: none;
+}
+ 
+button {
+  background-color: blue;
+  color: white;
+}
+ 
+ul li {
+  padding: 10px;
+}
+ 
+ul li:nth-child(2) {
+  list-style-type: square;
+}
+ 
+ul li:nth-child(3) {
+  font-size: 18px;
+}
+ 
+ol li:nth-child(1) {
+  margin-left: 20px;
+}
+ 
+ol li:nth-child(2) {
+  font-weight: bold;
+}
+ 
+ol li:nth-child(3) {
+  color: purple;
+}
+ 
+img {
+  width: 150px;
+  border-radius: 50%;
+}
+ 
+th {
+  background-color: gray;
+  padding: 10px;
+}
+ 
+td {
+  border: 1px solid black;
+}
+ 
+td:nth-child(2) {
+  text-align: center;
+}
+ 
+section {
+  background-color: lightblue;
+  padding: 20px;
+}
+ 
+article {
+  margin: 40px auto;
+  text-align: justify;
+}
+ 
+form {
+  margin-top: 20px;
+  padding: 10px;
+}
+ 
+input[type="text"] {
+  border: 1px solid blue;
+}
+ 
+footer {
+  font-size: 14px;
+  text-align: center;
+}
